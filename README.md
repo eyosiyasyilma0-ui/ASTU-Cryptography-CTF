@@ -42,3 +42,22 @@ Result: The hashes matched, confirming the original input was hello.
 Important: SHA-256 is a one-way hashing algorithm. The original input was recovered through candidate testing, not decryption.
 
 Flag:astuEC{hello}
+
+<img width="670" height="325" alt="image" src="https://github.com/user-attachments/assets/4dec5889-b427-4fbb-90e2-f6ba09262c35" />
+
+# Mission 03: Multi-Layer Encoding
+
+Objective: Decode a message that uses multiple encoding layers.
+
+Methods:
+
+1.Converted hexadecimal data into text using xxd -r -p.
+
+2.Identified Base64 encoding.
+
+3.Decoded the Base64 layers using base64 -d.
+
+4.Combined the three recovered message parts.
+
+Flag:astuEC{decode_the_layer}
+
