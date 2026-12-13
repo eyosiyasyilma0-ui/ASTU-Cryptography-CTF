@@ -61,3 +61,45 @@ Methods:
 
 Flag:astuEC{decode_the_layer}
 
+<img width="805" height="904" alt="image" src="https://github.com/user-attachments/assets/df9c1b3c-30aa-4e33-986a-64574f0f5074" />
+
+# Mission 04: XOR Missing Key
+
+Objective: Recover the plaintext and the missing single-byte XOR key.
+
+Method:
+
+Converted the hexadecimal ciphertext into bytes.
+
+Tested possible single-byte keys.
+
+Identified the matching key as decimal 42 (hexadecimal 2a).
+
+XOR-decrypted the ciphertext using the recovered key.
+
+Recovered key: 42
+
+Recovered plaintext:
+
+astuEC{xor_needs_a_key}
+
+Flag:
+
+astuEC{xor_needs_a_key}
+
+Python XOR Decryption Tool
+
+The project includes xor_tool.py, a reusable Python program that:
+
+Accepts a single-byte XOR key from the user.
+
+Accepts ciphertext in hexadecimal format.
+
+Converts HEX into bytes.
+
+Decrypts the ciphertext using XOR.
+
+Displays the restored original data.
+
+Checks that the key is between 0 and 255.
+
