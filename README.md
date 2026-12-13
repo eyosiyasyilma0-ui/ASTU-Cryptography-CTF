@@ -103,3 +103,6 @@ Displays the restored original data.
 
 Checks that the key is between 0 and 255.
 
+<img width="787" height="891" alt="image" src="https://github.com/user-attachments/assets/4e389b85-ed44-4100-8ef3-f38318c8386d" />
+
+
